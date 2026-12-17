@@ -36,6 +36,8 @@ http://tracker.dler.org:6969/announce
 
 http://tracker.edkj.club:6969/announce
 
+http://tracker.internetwarriors.net:1337/announce
+
 http://tracker.mywaifu.best:6969/announce
 
 http://tracker.okade.pro:1337/announce
@@ -71,6 +73,8 @@ https://t.213891.xyz:443/announce
 https://t1.hloli.org:443/announce
 
 https://tr.abiir.top:443/announce
+
+https://tr.burnabyhighstar.com:443/announce
 
 https://tr.nyacat.pw:443/announce
 
